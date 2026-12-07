@@ -1,0 +1,17 @@
+{
+  "provider": "OpenAI",
+  "tool": "Codex native image generation (image_gen)",
+  "model_version": "Exact backend model ID and version are not exposed by the native tool.",
+  "generated_date": "2026-11-28",
+  "prompt": "High-resolution clean scientific isometric concept illustration for an IEEE thermal-engineering paper, on pure white, wide landscape aspect. Show one thin square composite electronic heat spreader with a single small, smooth, completely blank graphite microprocessor centered on its upper face. On the plate, beneath and beside the chip, a subtle diffuse peach thermal glow and a slightly off-center soft blue-green heterogeneous material domain without sharp enclosure. Low-profile brushed blue aluminum cooling rails only along the four perimeter edges, no tubing and no tall fins. Exactly thirty-six identical tiny metallic thermocouple probes as a regular six-by-six square lattice on the active plate inside the cooling edges. Six straight evenly spaced rows of six probes in isometric projection. Make the chip footprint smaller than the central gap between the four middle probes so the full regular lattice remains visible. Tiny pins with dark teal heads, without wires. Make plate and probes technically legible at 3-inch print size, square plate rotated to show front and right thin edges, crisp engineered 3D illustration, restrained palette and shadows. Object fills the canvas with modest whitespace, centered. Absolutely no lettering, labels, annotations, arrows, numbers, logos, color bar, watermarks, or other text. A conceptual instrument illustration only.",
+  "reference_images": [],
+  "selected_output": "fig1_ai_spreader_concept.png",
+  "dimensions_px": [
+    1536,
+    1024
+  ],
+  "purpose": "Concept illustration of the simulated physical scenario; no measurements or quantitative thermal field are encoded.",
+  "manual_review": "Visually counted six rows of six probes, checked the centered chip, peripheral rails and absence of embedded text or logos.",
+  "manual_corrections": "Raster pixels unchanged. Editable callouts and coordinate leaders are composed separately in Matplotlib.",
+  "disclosure": "OpenAI Codex's native image-generation tool created the conceptual heat-spreader illustration in Fig. 1a. Vector annotations and the model schematic were composed in Matplotlib."
+}

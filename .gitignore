@@ -1,0 +1,31 @@
+# Secrets, credentials, and local tokens (NEVER commit)
+.env
+.env.*
+!.env.example
+auth.json
+auth.json.lock
+*.key
+*.pem
+*secret*
+*token*
+config.toml
+config.local.toml
+mcp_config.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Temporary scratch directory (do NOT ignore examples/)
+tmp/
+scratch/

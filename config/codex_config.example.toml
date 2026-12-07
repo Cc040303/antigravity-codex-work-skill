@@ -1,0 +1,46 @@
+# Example ~/.codex/config.toml for antigravity-codex-work-skill
+#
+# SECURITY NOTICE:
+# - Do NOT put API keys, OAuth tokens, or personal credentials in this file.
+# - Sign in using official `codex login` (stored separately in your local ~/.codex/auth.json,
+#   which must NEVER be committed to Git).
+# - Replace all `<...>` placeholders with your own local paths before copying to ~/.codex/config.toml.
+
+sandbox_mode = "workspace-write"
+web_search = "live"
+model_verbosity = "medium"
+
+# Choose any Codex model available to your account (can also be overridden via -Model in find_and_run_codex.ps1)
+model = "gpt-6.2-sol"
+model_reasoning_effort = "high"
+service_tier = "default"
+
+[windows]
+sandbox = "elevated"
+
+[sandbox_workspace_write]
+network_access = true
+
+# ---------------------------------------------------------------------------
+# Optional MCP Server Templates (uncomment and customize if needed)
+# ---------------------------------------------------------------------------
+
+# [mcp_servers.matlab]
+# command = "<PATH_TO_MATLAB_MCP_SERVER>/matlab-mcp-server-windows-x64.exe"
+# args = [
+#   "--matlab-root=<PATH_TO_MATLAB_ROOT>",
+#   "--initial-working-folder=<PATH_TO_WORKSPACE>",
+#   "--disable-telemetry=true"
+# ]
+# env_vars = ["WINDIR"]
+# startup_timeout_sec = 180.0
+# tool_timeout_sec = 300.0
+
+# [mcp_servers.nature-academic-search]
+# command = "<PATH_TO_PYTHON_VENV>/python.exe"
+# args = ["-m", "nature_academic_search.server"]
+#
+# [mcp_servers.nature-academic-search.env]
+# PUBMED_EMAIL = "<YOUR_EMAIL_FOR_NCBI_POLITE_POOL>"
+# PYTHONIOENCODING = "utf-8"
+# PYTHONUTF8 = "1"
